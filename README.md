@@ -1,0 +1,1 @@
+# weekly-assignment-app-shell-and-communities-directory
